@@ -15,9 +15,14 @@ encoder = joblib.load('label_encoder.pkl')  # Replace with the actual path to yo
 
 # Function to clean text
 def clean_text(text):
-    # Remove non-alphanumeric characters and convert to lowercase
-    cleaned_text = re.sub(r'[^a-zA-Z0-9\s]', '', text.lower())
-    return cleaned_text
+    if isinstance(text, str):
+        # Remove non-alphanumeric characters and convert to lowercase
+        cleaned_text = re.sub(r'[^a-zA-Z0-9\s]', '', text.lower())
+        return cleaned_text
+    else:
+        # If the input is not a string, return an empty string or handle it accordingly
+        return ''
+
 
 # Function to calculate sentiment polarity using TextBlob
 def polarity_txt(text):
