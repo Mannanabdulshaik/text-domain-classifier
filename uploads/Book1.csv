@@ -1,0 +1,200 @@
+s no.,Student Name,Section,Title,Title
+1,Beeravelli Aravind Reddy,CSE-1,A web based review application for tourist places.,Web application  to report urban infrastructure issues
+2,AKULA DILEEP KUMAR ,CSE-2,Image Caption Generator using Deep Learning (CNN and LSTM),Resume analysis and Job recommendation system using ML
+3,Yalamanchi Sravani,CSE-2,Malware Detection Using Cloud ,Hiding data in multimedia files using steganography
+4,B Sai Tanmaiyee Reddy ,CSE-1,Destination Alert: GPS Message Notifier,MGIT Alumini
+5,K.E.SHRAVYA,CSE-2,MOVIE RECOMMEDER SYSTEM,PROVIDING SALES INSIGHTS USING DATA ANALYSIS
+6,BICHALA RAMESH PREM SAI ,CSE-1,Multi-Disease detection system,CareCloud: Empowering health 
+7,Chintha Manish Kumar,CSE-3,Digital twin for smart operations - Data Science for Prescriptive analytics ,Getting Soil Health Intelligence through a Smart phone Image based soil-testing facility.
+8,VALLURI SAILOKESH,CSE-2,Personal cloud using Raspberry pi,Blockchain-Based Electronic Health Records
+9,Janvi Nalla,CSE-1, Efficacy of Bluetooth-Based Data Collection for Road Traffic Analysis and Visualization Using Big Data Analytics,Smart Travel:Bon Voyage
+10,Kukudala Akash Reddy ,CSE-1,RouteBuddy: Social Ride Sharing and Tracking,CampusBusTracker: Real-time Bus Tracking and Route Information
+11,Jami Vyas Vamsi Srinivas ,CSE-1,Bengali to Telugu translation,Secure Management of Medical Data and Analytics
+12,JITTA VARUN REDDY,CSE-1,Bengali AI-Speech recognition,Secure Management of Medical Data and Analytics
+13,K.Srikanth Chary,CSE-1,Flora Scan,CampusBusTracker
+14,Yegishetty Vamshi Krishna,CSE-2,Abstractive text Summarization,AI content generator
+15,BASA ANUSHA YADAV ,CSE-1,Data Extraction From Website Using Python,Machine Learning For Web Vulnerability Detection : The Case of Cross-Site Request Forgery.
+16,Janvi Nalla,CSE-1,College website: timetable generation,Smart travel:Bon voyage
+17,Pusala Sravya,CSE-1,Chronic -kidney Disease using deep Learning ,Machine Learning for web Vulnerability Detection:The case of cross-site Request forgery
+18,Bajjuri Sai Theja ,CSE-2,Person based authentication by Face Recognition,Intelligent video surveillance system
+19,Adithi Venkat ,CSE-2,Detection of Road Lane Lines ,Estimating the Performance of A Product upon Launch
+20,Matheth Abhirami ,CSE-2,Early detection of Bladder Cancer from Urine Cytological Image using Deep Learning,Design of a biomarker for breast cancer detection using Deep Learning
+21,Bhavya Sahithi Mandadi,CSE-2,SIGN LANGUAGE RECOGNITION USING OPENCV-PYTHON,AIR QUALITY DETECTION USING SENSOR AND DASHBOARD TO MONITOR POLLUTION
+22,P Shiv Kalyan,CSE-1,Game controlling through hand detection-Computer Vision,Fake user detection using Machine Learning 
+23,PATHLOTH NARENDER ,CSE-1,Village Development System ,FACIAL DEPTH MAPS FOR OBSTRUCTIVE SLEEP
+24,Ayush Kumar ,CSE-1,Movies Recommendation Web Application,Smart Appointment System 
+25,S D S BHARADWAJ,CSE-1,DeliverFlow Web: Optimizing Delivery Processes Using Web Technologies,AlgoVis: Visualizing Algorithmic Operations
+26,PRANAV KRISHNA NAMANA ,CSE-1,Finding variation in the critical and audience ratings of film based on standard rating website data,Deep Photo Style Transfer using Computer vision
+27,Chamala Preetham Reddy,CSE-1,Quiz application ,E commerce website 
+28,Peddinti Suprathika ,CSE-1,Cyber security threats and their connection with Twitter.,Current trends in cyber security for Drone.
+29,Nallapati Koteswara Sai Vivek,CSE-1,Placement Information System using Cloud computing,Current Trends in Cyber Security for Drones
+30,Amirishetti Saikumar ,CSE-1,Virtual tour of historical sites,FACIAL DEPTH MAPS FOR OBSTRUCTIVE SLEEP
+31,Deekonda Harini ,CSE-1,Malware detection in cloud computing ,"""Growth Catalyst: Enhancing Indian Farming with ML-Based Crop and Disease Insights"""
+32,Anabathula Sai Chandu ,CSE-2,Face recognition based attendance system ,Fingerprint based Smart ATM Machine 
+33,ERANKI SRIKAAVYA,CSE-2,Visualizing and Forecasting Stocks using Dash,Employment Contract Review and Analysis System
+34,Duddukuri Sowjanya,CSE-2,Real-time object measurements,Fingerprint based smart ATM machine
+35,Motepalli Vedavallika ,CSE-2,""" Online Farming Procurement Using Devops """,""" Growth Catalyst: Enhancing Indian Farming with ML-Based Crop and Disease Insights """
+36,B KEERTHANA,CSE-1,Cuisine Insight: Recipe Details & Flavorful Feedback,"Enhancing Privacy and Efficiency: A Novel Framework for Distributed Graph Data Collection in IoT"""
+37,Nikitha Kallem,CSE-1,AI based voice prescription ,Secure Data Transfer and Deletion in cloud computing 
+38,Chamala Preetham Reddy,CSE-1,Student feedback system ,Stock market dashboard 
+39,MOHD ABDUL KHABEER,CSE-2,Blurring and Anonymizing Faces in Real Time with OpenCV and Python,Super Cipher Cryptography System using three keys which provide triple layer of security.
+40,GORITYALA SAI ASHISH KUMAR,CSE-2,Real-Time Voice Translation for Phone Calls using Cloud Services,Gesture-Controlled IoT Interface for PC: Hands-Free Navigation and Interaction
+41,JUKANTI BHANU,CSE-2,Streamlining Shopping Decisions: Building a Price Comparison Website ,NLP-Powered Telegram Chat Bot with Dialogflow and Flask
+42,kendyala supriya,CSE-2,flight fare prediction using machine learning,plant leaf blight diseases identification
+43,KAPPAGANTULA ROHIT ,CSE-1,IPL MATCH ANALYTICS,IPL MATCH PREDICTIONS
+44,B RUTHVIK,CSE-1,Mental health support Network,Detection and Classification of skin diseases using Deep Learning 
+45,KADARU SAMEEKSHA,CSE-2,Traffic volume estimation using machine learning,Hand-written mathematical equation solver
+46,Mohammed Naveed Irshad ,CSE-2,T20 score predictor,Smart walk stick
+47,chigullapally vijay sai ,CSE-3,"An integrated CNN and web based framework for plant disease detection, classification and crop recommendation ",COMA patient health monitoring system using IOT
+48,M RANITH KUMAR,CSE-2,TRAFFIC SIGNAL IDENTIFICATION IN ADVANCED DRIVER ASSISTANCE  SYSTEMS USING CNN,Smart walk stick
+49,ACHE SAITEJA,CSE-2,Car price prediction using machine learning,SafeDrive Alert: Next-Gen Driver Drowsiness Detection System
+50,VAJJA TEJA,CSE-2,The Analysis and Prediction of Stock Price,Early Prediction of  the Presence of Autism in Child Using ML
+51,MOTHE SAIKIRAN GOUD,CSE-2,Malware detection using machine learning ,Smart Aquarium 
+52,VIDEEPTHI VEDANTHAM,CSE-2,Detection Of Alzhiemer's Using CNN,Smart Aquarium
+53,Mangena Bhanu Tej ,CSE-2,Advancing Academic Integrity: Innovations in Automated Online Exam Proctoring,A Deep Learning Approach for Cyber Threat Detection using Event Profiles and artificial Neural Networks
+54,Donthi Pruthvidhar Reddy,CSE-2,SMS spam ditection ,Lung Diseases Classification by Analysis of Lung Tissue Densities
+55,Sonal Vikram Shah,CSE-1,Sign Language Recognition using computer vision ,Anti Fraud Model for Internet Loan
+56,Naini Jaganmohanreddy ,CSE-2,Handwritten digit recognition using CNN,Automatic pet feeder
+57,MARNI LOHITH,CSE-2,Guarding the Virtual Gates: Machine Learning-Powered Detection of Phishing Websites,Major Project: Design of a biomarker for breast cancer detection using Deep Learning
+58,Vishak Baddur Sadanand ,CSE-1,Employee Attrition Prediction,Deep Photo Style Transfer using Computer vision
+59,Dharam vinay ,CSE-2,House price prediction using machine learning in python.,Developing a online store web application using flask or django.
+60,KATRAVATH MALLESH,CSE-2,Traffic Sign Recognition system,Diabetes Prediction System
+61,Vadlamudi lakshmi poojitha,CSE-1,Energy consumption estimation for a specific machine using solar panels ,Smart trolley using RFID
+62,Gorantla Manoj Kumar,CSE-3,"VIVA - ""Virtual Intelligent Voice Assistant""",AgroSilvics: Harnessing Machine Learning and  Computer Vision for Intelligent Crop and Tree  Recommendations
+63,Ch Rushik,CSE-3,Hand Sign Recognition using Python,Ticket Reselling Web Application
+64,MALLAK DILEEP KUMAR ,CSE-2,HEART DISEASE PREDICTION ,Secure storage and access of data in cloud computing 
+65,A.NEELKAMAL,CSE-2,Vehicle Detection using neural networks ,Diabetes prevention using machine learning techniques 
+66,Rachamalla Murari,CSE-3,VMS- Virtual Music System,Agro-Silvics: Harnessing Machine Learning and Computer Vision for Intelligent Crop and Tree Recommendations
+67,Paladugu Naiyani ,CSE-2,AI-Based Plant Species Identification ,Flocking to the Cloud: A Cloud-Based Responsive Blog
+68,HITESH VARMA VETUKURI,CSE-3,Analysis and prediction of stock price based on optimised LSTM and GRU models,Car damage severity estimation for insurance claim using deep transfer learning
+69,Pernapati Venkata Naga Rajeev ,CSE-1,Automated resume screening using ml and nlp,Infinite Runner
+70,Thota Yashwanth,CSE-3,Virtual AI Assistant,Placement Pal
+71,SOMANABOINA AJAY SAI,CSE-2,Quantum Programming Language ,VPN tunneling protocol 
+72,Chakilam Rakshith,CSE-2,Automation nutrition level Determination using Machine Learning,Efficiency of Bluetooth-Based Data Collection for Road Traffic Analysis and Visualization Using Big Data Analytics
+73,Saketh Sakilam,CSE-3,Diabetes Prediction using Machine Learning Models.,Car Damage Severity Estimation for Insurance Claim using Deep Transfer Learning.
+74,KAMANDLA SHREYA,CSE-1,Employee Payslip Generation based on Face Recognition,Encryption and Decryption Website
+75,D.Tulasi,CSE-1,PLACEMENT MANAGEMENT SYSTEM ,Motion Detection & Security Notify System
+76,Devathoti Kalyani,CSE-1,â€œVoice Facilitated Electronic Mail Serviceâ€,Breast Cancer Detection Using Machine Learning 
+77,Vadala Ranna,CSE-2,Scrape YouTube comments for Sentimental Analysis ,Customer Segmentation using Hierarchical Clustering
+78,Modi Krishna Paramathma ,CSE-1,CommunityTable: Linking Surplus Food to Empowerment,SCDSA-Powered V2C Communication: Safeguarding IoT Data Integrity in a Resource-Constrained Environment
+79,Valaboju Sri lakshmi gayathri ,CSE-1,Fertilizer recommendation system ,Underwater image enhancement.
+80,Harsha vardhan.K,CSE-3,Cryptocurrency advice options,Bitcoin live price tracking with the help of IOT
+81,Govinda Krishna,CSE-3,Weather forecasting (python),Driver Drowsiness detection
+82,ch sai mohit,CSE-2,yoga poses identification ,organ donation an transplant system
+83,Mulukuntla Rohan,CSE-1,Augmented Reality Transforming School Education: From Theory to Immersive Learning,MoodSync: Enhancing Emotional Connection through Music Selection
+84,Elumagandla Nikhil,CSE-2,Voice-Infused Conversational AI: Personalised Interactions through Advanced Learning Models and Auditory Engagement,Vehicle Accident Detection and Rescue System using IoT
+85,K Vamshi Reddy,CSE-1,Smart Edu: Web portal,Mgit Portal : A full stack Web Application
+86,Ragi Yashaswini ,CSE-2,Prediction and diagnosis of heart disease patients using data mining techniques ,"AI powered system for public opinions,trend identification and customer feedback on social media"
+87,Thakur Rithik Singh,CSE-3,Monkey Pox detection or multi lingo hate speech detection,Bug prioritization using meta-heuristic algorithms 
+88,Somarapu Rama ,CSE-2,Text Translation Using Python With GUI ,An Unified Algorithm Based On Improvement Of AES
+89,Viraj Boga,CSE-3,Application of data storage management system in blockchain-based technology ,IRIS Recognition Using Matlab Code
+90,S Manohar Reddy,CSE-2,Driver Drowsiness Detection system using Machine Learning,Interactive Q&A
+91,NYALATA SAI RAM ,CSE-2,Detection of lung inflammation using chest X-ray,phishing website detection by machine learning techniques
+92,Sudugu Tejasvi ,CSE-2,Id card and face identification 3 steps Identity authentication,Lion optimization algorithm 
+93,Talari Archana,CSE-2,Ensemble Machine Learning Algorithms Based Customer churn prediction in banking..,Fraudulent  product identification using blockchain
+94,Peesa Jeevan Kumar,CSE-3,Traffic Sign Recognition,Banking and Financial Management System with Credit Scoring
+95,Jatin Varma Kalidindi,CSE-3,Image colorisation using machine learning and artificial intelligence ,Multilingual speaker recognition on Indian languages
+96,PATHURI SARITHA,CSE-2,classification model to predict probability of successÂ ofÂ aÂ restaurant,E-commerce product price tracker and comparison
+97,BALA MADHURI SIKHINAM,CSE-2,A HYBRID MACHINE LEARNING APPROACH FOR DETECTING  DISTRIBUTED DENIAL OF SERVICE (DDOS) ATTACK,Efficacy of Bluetooth-Based Data Collection for Road Traffic Analysis and Visualization Using Big Data Analytics
+98,Peesa Jeevan Kumar,CSE-3,Job Interview Practice Bot,Real-Time Chat Application with Advanced Data Analysis
+99,SHIVA SAINATH REDDY,CSE-1,Geo-snap attendance marking system,sensor based customer following trolley
+100,K.Jhansi ,CSE-3,Medical indemnity cost prediction using Machine learning ,Financial risk forecast analysis based on Deep learning 
+101,Peesa Jeevan Kumar,CSE-3,Cursor Movement By Hand Gesture,Travel Together - A Travel Group Social System Using Python
+102,Ahmed Mohammed Mansoor ,CSE-2,Pharmacy Management system ,Assistive input devices with intel ACAT system 
+103,Yanamala Yamuna,CSE-1,Modeling and Predicting Of Cyber Hacking Breaches,Under Water Image Enhancement technique
+104,Honey sanath nellore,CSE-2,Personalised photobook application,Food spoil detection
+105,Aditya Muley,CSE-1,Aptitude Test Trainer App(serverless Architecture),Aptitude Test Trainer App(backend implementation through spring boot)
+106,Kala Dheeraj Kumar,CSE-2,Cultivating Customer Retention,Empowering Water Management with IoT-Embedded Monitoring Systems
+107,Mankala Sai Teja,CSE-2,Laptop Price Predictor Using regression,Diagnosis of covid 19 from chest x-ray images using wavelets-based  depthwise convolution network
+108,Adepu Srija,CSE-1,Skin care product recommendation system,"Enhancing Privacy and Efficiency: A Novel Framework for Distributed Graph Data Collection in IoT"""
+109,Likhitha Varma N ,CSE-1,Campus Placement Portal,SCDSA-Powered V2C Communication: Safeguarding IoT Data Integrity in a Resource-Constrained Environment
+110,P.Ajay ,CSE-3,Image Encryption,Smart waste mangement system using IOT
+111,Nelluri Poojitha,CSE-1,REALTIME AUTOMATIC HELMET DETECTION OF BIKE RIDERS,SECURING ATM TRANSACTIONS USING FACE RECOGNITION
+112,Maripelly Sandeep,CSE-1,"BurnPotential: Forecasting Your Caloric Expenditure""",Implementation of E-Health Care System using Web  Services and Cloud Computing
+113,Myneni Jahnavi ,CSE-1,Gesture Language Detection ,Implementation of E-Health Care System using Web Services and Cloud Computing
+114,BEESAM DEEKSHITHA ,CSE-1,CHATBOT SYSTEM FOR HEALTHCARE ,SOLAR FLOOR CLEANER ROBOT 
+115,THATI SAI SUSHMITHA ,CSE-3,Gender and age detection using face recognition ,Fake Profile Identification in social network using Machine Learning and NLP
+116,Vivek Rachakonda ,CSE-2,Social media mobile application for food vloggers,Image processing using green cloud computing 
+117,Rangineny sai kiran,CSE-1,SpotifyPocket: your offline playlist player,CampusTweet: Empowering University Knowledge Sharing
+118,Enukulla Viditha Reddy,CSE-2,Bus Location Tracking and Timings Information Service ,Fake Profile Identification in online social networks using machine learning and NLP 
+119,SRIPERAMBHUDURI SATHWIK,CSE-3,Recognition of Static Hand Gestures using transfer Learning,Enroachment detection in IOT devices using deep learning Techniques
+120,M V VISHNU KARTHIK,CSE-3,TRAFFIC SIGN RECOGNITION USING DEEP LAYER NEURAL NETWORKS,A SPEAKER-INDEPENDENT AUDIO-VISUAL MODEL FOR SPEECH SEPERATION
+121,Boge Sahithi,CSE-3,Predictive analytics approach for brain stroke prediction using machine learning algorithms,Stress level prediction using machine learning algorithm with grid search
+122,Prasanth vamshi B,CSE-3,Gst billing with python,Analyzing and Detecting Money-Laundering Accounts in Online Social Networks 
+123,Samala Keerthi ,CSE-3,Image Colorization using CNN and Autoencoder,OCR of Hindi handwritten text
+124,Banavath Gethanjali,CSE-3,review of analysis on crowd gathering risks and its evaluation methods,A  self-learning genetic algorithm based on reinforcement learning for flexible job-shop scheduling problem(group)
+125,Billa Siri Chandana,CSE-3,Currency Recognition For The Visually Impaired People,A self-learning genetic algorithm based on reinforcement learning for flexible job-shop scheduling problem (group-2 members)
+126,MANDADI YASHESS CHANDRA REDDY,CSE-1,Estimating Software Anomalies using Machine Learning,Toll Collection using RFID and Arduino
+127,Manikoushik Pabba,CSE-1,Analysis of Hashtags on various Social media Platforms,Mouse cursor controlling system for paralyzed people using facial expressions
+128,KOMMU SRIYA ,CSE-2,A machine learning based clickbait detection ,DESIGN AND  IMPLEMENTATION OF E-COMMERCE RECOMMENDATION SYSTEM  MODEL BASED ON CLOUD COMPUTING
+129,Simhadri Viswa Sri Adithya Charya,CSE-3,ReelFinder-Tailored Movie Suggestions and Enhanced Search,Virtual Voices Matter - Delving Sentiments of Video Game Enthusiasts
+130,MACHA AKASH,CSE-3,"Gym Fitness Management System Python Project using Django, HTML5, CSS, JS, MySQL",CODESIV - Online Compiler
+131,Sunnam Harsha Vardhan,CSE-3,MGITbot,Placement Pal
+132,Kollu Rohith ,CSE-2,Alzheimer disease detection using deep learning,BREAST CANCER DETECTION USING DEEP LEARNING
+133,Dasari Saikamal,CSE-3,Placements assistance website,Project submission and evaluation portal for collision avoidance.
+134,Teegala Pavan Reddy,CSE-3,Real Time Object Size Meaurement,Human Activity Recognition
+135,Eshwar,CSE-3,A Trusted Blockchain-Based Traceability System for	Fruit and Vegetable Agricultural Products.,Smart Blind  Stick using IoT
+136,Ayush Kumar ,CSE-1,Comparing Groceries Product Prices,Smart Appointment System 
+137,SANHITHA REDDY MANIKANTI ,CSE-3,WellCare Connect: Smart Health Query and Response System,MediGuard Alert System
+138,SATHAR DINESH,CSE-3,Fortifying cloud data security: Empowering through homomorphic encryption ,Blockchain powered decentralised cloud storage 
+139,Yegishetty Vamshi Krishna,CSE-2,Abstractive text summarization,AI content generator 
+140,MANJU SREE DODDA ,CSE-3,Parkinson's disease prediction using machine learning ,Online digital cheque clearance Verification system using blockchain.
+141,Mulukuntla Rohan,CSE-1,Augmented Reality Transforming School Education: From Theory to Immersive Learning,A Machine Learning Framework for Early-Stage Detection of Autism Spectrum Disorders
+142,Redapaka Jagadeeshwar ,CSE-1,Cpu scheduling algorithm Representation ,Title customer following trolley
+143,C.Yellamma ,CSE-1,"Web application using php,react and css",Python project on traffic sign recognition in automatic vehicles 
+144,Sai Tanmaiyee Reddy ,CSE-1,MGIT Alumini Bonding ,MGIT Winnou
+145,G.Arun Kumar ,CSE-2,Android battery saver system ,Mobile wallet with merchant payment
+146,Poojitha Murikipudi,CSE-3,Enhancing Movie Experiences: A Comprehensive Movie Recommendation System Project,Attendance Monitoring system in virtual class
+147,Vyvaswath Bhupasamudram,CSE-3,Child vaccination management system,Pet shop website
+148,Beeravelli Aravind Reddy,CSE-1,A web application for addressing Urban infrastructure Issues.,MGIT Winnou
+149,Srikakula Sai Anusha ,CSE-3,Designing a Robust and Accurate Model for Consumer-Centric Short-Term Load Forecasting in Microgrid Environment,Advancements in Mine Detection and Classification Techniques for Underwater Security
+150,Istarla sreecharan ,CSE-1,Diabetes readmission prediction ,NSE Stock Monitoring using Robotic Process Automation  
+151,BASWA NITHIN KUMAR,CSE-3,Gesture volume control,An Efficient Modified Genetic Algorithm For Integrated Process Planning-Job Scheduling
+152,Nevar Sovereign Grace ,CSE-1,Diabetic Retinopathy ,Pathology Classification 
+153,Meghna garlapati ,CSE-3,QR code with block chain technology for medical ownership,Cutting edge IOT technology for smart India pharma
+154,Apeksha Sharma ,CSE-3,Efficient license plate recognition system utilising OpenCV,Enhancing image segmentation through CNN-based techniques for Precise object extraction 
+155,Nuzhath Unnisa ,CSE-1,Crime analysis and prediction using machine learning ,Pathology classification website 
+156,B Sai Nithin,CSE-3,Gesture Recognition-based AI Virtual Mouse,An Efficient Modified Genetic Algorithm For Integrated Process Planning-Job Scheduling
+157,TARUN REDDY DOSAPALLY ,CSE-1,Detecting Mental Disorders in Social Media Through Emotional Patterns- The case of Anorexia and Depression,.Nse Stock Monitoring & Prediction Using Robotic Process Automation 
+158,Kancharla Harsha Vardhan,CSE-1,AUTOMATIC SUN TRACKING SOLAR PANEL,CROPPING PATTERN USING MACHINE LEARNING TECHNIQUES
+159,Kampalli Avinash Reddy,CSE-1,VIDEO GESTURE ANALYSIS FOR AUTISM SPECTRUM DISORDER DETECTION,CROPPING PATTERN USING MACHINE LEARNING TECHNIQUES
+160,Komuravelly Sairithik,CSE-1,OLD AGE HOME MANAGEMENT SYSTEM (Using  PHP & MYSQL) ,Product Rating System
+161,Samudrala Shashank ,CSE-1,Manhole detection using IOT,DETERMINING FAKE STATEMENTS MADE BY PUBLIC FIGURES  BY MEANS OF ARTIFICIAL INTELLIGENCE
+162,Pettigadi Ankitha ,CSE-1,Service swift,Big Data Analytics and Mining for Effective Visualization and Trends Forecasting of Crime Data
+163,Vyvaswath Bhupasamudram,CSE-3,Child vaccination management system,Pet store and breed site
+164,Ega Pujitha ,CSE-3,Web based Alumni software ,Crop Yield Prediction using Machine Learning 
+165,Boga Viraj,CSE-3,Robust Audio Anti-Spoofing with Fusion-Reconstruction Learning on Multi-Order Spectrograms,Self Learning Genetic Algorithm based on Reinforcement Learning for flexible Job scheduling algorithm
+166,KALLE SAI KRISHNA,CSE-1,Traffic sign recognition using convolutional neutral networks ,PRODUCT RATING SYSTEM
+167,SHAIK ABDUL MANNAN ,CSE-3,DRIVER DROWZINESS DETECTION USING BLINK SENSOR, Attendance tracking system using cloud computing
+168,kanthala shravya shri,CSE-2,fake social media profile detection using machine learning,stress detection in employees using machine learning
+169,GOUTAMI MOKA,CSE-3,Image classification for different types of artificial and living things.,vechiles penality system for voilation of traffic rules.
+170,JALIGAM TEJA SREE,CSE-3,HEALTH RECOMMENDATION SYSTEM USING ARTIFICIAL INTELLIGENCE,WEEDS DETECTION AND CLASSIFICATION
+171,PALA UDAY KUMAR REDDY,CSE-3,online digital cheque and clearance and verification system using block chain,A Lightweight Privacy-Preserving Communication Protocol for Heterogeneous IoT Environment
+172,Abhinay Durgam,CSE-3,savings and lending application using blockchain,iot color based product sorting machine
+173,Nalluri venkata Tejaswi ,CSE-1,Desktop Based voice assistant using python,Generating playlist using facial expressions 
+174,b. shiva sai krishna,CSE-3,Scheduling Beyond CPUs for HPC,An improved genetic algorithm and its application in neural network adversarial attack
+175,AMENA ARMAN,CSE-3,Brain Tumor Detection using CNN,Cybersecurity XSS attack
+176,Mohd. Muneeruddin,CSE-3,Eye Disease Prediction using Machine Learning,Inverse Cooking-Recipe Generation using Food Images
+177,Thuniki Bhuvan Raju ,CSE-3,Speech emotion detection,vehicle pooling full stack website
+178,VOORE MANASWINI,CSE-2,Machine Learning based breast cancer segmentation on mammogram images,Metaheuristic based Breast cancer detection using Vision transformer on thermogram images
+179,Isnagari SaiKeerthana ,CSE-1,"A Data Analytics Suite for Exploratory Predictive, and Visual Analysis of Type 2 Diabetes",Big Data Analytics and Mining for Effective Visualization and Trends Forecasting of Crime Data
+180,KUNCHALA ADITHYA,CSE-3,Customized burger website,Online Tutoring App
+181,Prasanth vamshi B,CSE-3,Pneumonia detection using cnn ,Land registration system using block chain
+182,Macharla Rajesh Kumar,CSE-1,Sudoku Solver,A MOBILE CLOUD-BASED ACCESS CONTROL WITH EFFICIENTLY OUTSOURCED DECRYPTION
+183,Gandham Prabhu ,CSE-2,MGIT Canteen Automation  System ,Anonymous and Traceable Group Data Sharing In Cloud Computing
+184,Silpi Teja Swaroop Reddy,CSE-3,Attendance System using Face Recognition , Development of SIEM tool 
+185,Adidela Nishanth Reddy,CSE-3, Forest fire prediction,Classification of Fruit Diseases using Feed Forward Back PropagationÂ NeuralÂ Network
+186,M.saitejareddy ,CSE-3,A deep learning based cryptocurrency price prediction using Lstm.,Development of SIEM tool
+187,SAHITHI CHITYALA ,CSE-3,Software project estimation using machine learning ,A Distributed Computing On Multi-Variant Diseases Prediction Through Un-Supervised Machine Learning For HealthCare Systems
+188,Samala Keerthi,CSE-3,Image Colorization using CNN and Autoencoder,Optimal Character Recognition of Hindi handwritten text
+189,Shaik umar farooq,CSE-2,MGIT Library system,Data visualization for Xcel sheets using Python
+190,YADAVALLI JAYANTH KUMAR,CSE-3,DECENTRALIZED ELECTION VOTING SYSTEM USING BLOCK CHAIN ,CROWDFUNDING-BASED-BLOCKCHAIN-PROJECT
+191,Jwala Persis,CSE-2,Machine Learning for Web  Vulnerability Detection:The Case of Cross-Site Request Forgery,A user-centric machine learning framework for cyber security operations center
+192,SANTOSH DAS,CSE-2,EduQuest,Blockchain-Based Identity Verification
+193,MADDURI SAI MALLESH,CSE-3, decentralized voting system using blockchain,Airspace Monitoring and Alert System for Drone or Flying Car Detection
+194,MOHAMMED KASHIF FARHAN,CSE-3,MONKEY POX DISEASE DETECTION AND CLASSIFICATION USING DEEP FEATURE FUSION MODEL,PREPARING SENSORS SO THAT IT CAN DETECT THE FLYING OBJECTS AND WARN THE USERS IN THAT AREA
+195,P Sreenidhi,CSE-1,Digital handwritten classifier ,Image segmentation using RCNN in deep learning
+196,Guguloth Saisri,CSE-3,cyber bullying detection ,seed health and quality detection 
+197,Kammari Supraja ,CSE-3,Iris Based human recognition using artificial neural network,Image based plant disease prediction and advising pesticides
+198,Reddy Gari Bhujanga Reddy,CSE-3,Detecting driver drowsyness and alerting by an alarm,Identifying bone tumor using X- Ray images
+199,A HARI HARAN ,CSE-2,FaceAttendance,intelligent traffic signal control system 

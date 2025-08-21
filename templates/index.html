@@ -1,38 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Project Domain Classifier</title>
+    <!-- <link rel="stylesheet" href="style.css">
+     -->
+
+    <style>
+        body::before {
+            content: "";
+            width: 100%;
+            height: 100vh;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background-image: url('/images/mgit12.jpeg');
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            z-index: -1;
+        }
+        body
+        {
+        background-color: aqua;
+        }
+        .right
+        {
+            position:absolute;
+            left:500px;
+        }
+        .right2
+        {
+            
+            position:absolute;
+            left:621px;
+        }
+        .right3
+        {
+            
+            position:absolute;
+            left:791px;
+        }
+        .right4
+        
+        {
+            
+            position:absolute;
+            left:793px;
+        }
+        .down
+        {
+            position: absolute;
+            top: 132px;
+        }
+    </style>
 </head>
+
+
 <body>
-    <h1>Project Domain Classifier</h1>
 
-    <form action="/predict" method="post">
-        <label for="title">Enter Project Title:</label>
-        <input type="text" id="title" name="title" required>
-        <button type="submit">Predict Domain</button>
-    </form>
+    
+    <h1 id="main" style="text-align:center">Project Domain Classifier</h1>
 
+
+        <form action="/predict" method="post">
+            <label for="title" class="right" >Enter Project Title:</label>
+            <input type="text" id="title" name="title" required class="right2">
+            <button type="submit" class="right3">Predict Domain</button>
+        </form>
+
+    <br>
     <br>
 
     <form action="/upload" method="post" enctype="multipart/form-data">
-        <label for="file">Upload CSV File:</label>
-        <input type="file" id="file" name="file" accept=".csv" required>
-        <button type="submit">Classify Domains</button>
+        <label for="file" class="right">Upload CSV File:</label>
+        <input type="file" id="file" name="file" accept=".csv" required class="right2">
+        <button type="submit" class="right4">Classify Domains</button>
     </form>
 
     {% if error %}
-        <p style="color: red;">{{ error }}</p>
+    <p id="error" >{{ error }}</p>
     {% endif %}
 
+    <br>
+    <br>
     {% if title and predicted_domain %}
-        <p><strong>Project Title:</strong> {{ title }}</p>
-        <p><strong>Predicted Domain:</strong> {{ predicted_domain }}</p>
+    <p class="right"><strong>Project Title:</strong> {{ title }}</p>
+    <p class="right down"><strong>Predicted Domain:</strong> {{ predicted_domain }}</p>
     {% endif %}
 
     {% if result_df %}
-        {{ result_df|safe }}
+    {{ result_df|safe }}
     {% endif %}
 </body>
+
 </html>
